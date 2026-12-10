@@ -1,6 +1,6 @@
 {
   "username": "eyeamthekiller0",
-  "updated": "2026-12-09T17:29:23.913210Z",
+  "updated": "2026-12-10T19:01:25.419142Z",
   "count": 123,
   "expansion_count": 0,
   "games": [
@@ -490,7 +490,7 @@
       "avg_rating": "7.00597",
       "num_ratings": "50532",
       "user_rating": "7",
-      "weight": "2.3993",
+      "weight": "2.3991",
       "num_plays": "0",
       "min_players": "3",
       "max_players": "6",
@@ -1335,9 +1335,7 @@
         "Move Through Deck",
         "Solo / Solitaire Game"
       ],
-      "families": [
-        "Admin: Upcoming Releases"
-      ]
+      "families": []
     },
     {
       "id": "465669",
@@ -3922,7 +3920,7 @@
       "avg_rating": "8.60463",
       "num_ratings": "15287",
       "user_rating": "",
-      "weight": "2.9102",
+      "weight": "2.9104",
       "num_plays": "0",
       "min_players": "1",
       "max_players": "4",
